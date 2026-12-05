@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="176" role="img" aria-labelledby="title desc">
+  <title id="title">Three lines from rtk go test</title>
+  <desc id="desc">The name TestFail, its location foo_test.go:42, and the message “values differ after normalization” survive log compression.</desc>
+  <style>
+    text {
+      font: 16px ui-monospace, Menlo, Consolas, "Liberation Mono", monospace;
+      fill: #eeeefe;
+    }
+    .trace { transform: scaleX(.42); }
+    .output { transform: translateX(42%); }
+    .short, .pulse { display: none; }
+
+    @media (max-width: 715px) {
+      .trace { transform: scaleX(.34); }
+      .output { transform: translateX(34%); }
+      text { font-size: 14px; }
+    }
+    @media (max-width: 515px) {
+      .long { display: none; }
+      .short { display: block; }
+    }
+    @media (max-width: 365px) {
+      .trace { transform: scaleX(.25); }
+      .output { transform: translateX(25%); }
+      text { font-size: 13px; }
+    }
+    @media (max-width: 280px) {
+      .trace { transform: scaleX(.12); }
+      .output { transform: translateX(12%); }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .pulse {
+        display: inline;
+        stroke: #fff;
+        stroke-linecap: round;
+        stroke-dasharray: 9 110;
+        stroke-dashoffset: 10;
+        filter: drop-shadow(0 0 4px #fff);
+        animation: send 7s ease-in-out infinite;
+      }
+      .location { animation: arrive 7s .55s infinite both; }
+      .message { animation: arrive 7s 1.1s infinite both; }
+      .detail { animation: reset 7s infinite; }
+      @keyframes send {
+        0%, 5% { stroke-dashoffset: 10; }
+        32%, 100% { stroke-dashoffset: -101; }
+      }
+      @keyframes arrive {
+        0%, 25% { clip-path: inset(-5px 100% -5px -5px); opacity: 0; }
+        36%, 100% { clip-path: inset(-5px); opacity: 1; }
+      }
+      @keyframes reset {
+        0%, 20%, 100% { opacity: 0; }
+        30%, 94% { opacity: 1; }
+      }
+    }
+  </style>
+  <defs>
+    <linearGradient id="lines">
+      <stop stop-color="#5167a1"/>
+      <stop offset=".56" stop-color="#685798"/>
+      <stop offset=".87" stop-color="#14132e" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="night">
+      <stop stop-color="#1d2147"/>
+      <stop offset=".6" stop-color="#131328"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#night)"/>
+
+  <!-- Only the paths stretch with the container. Type stays at reading size. -->
+  <svg width="100%" height="176" viewBox="0 0 400 176" preserveAspectRatio="none">
+    <g class="trace" fill="none">
+      <path stroke="url(#lines)" d="
+        M-5 -26 H103 C229 -26 208 82 343 82 H391
+        M-5 -17 H103 C229 -17 208 82 343 82 H391
+        M-5 -8 H103 C229 -8 208 82 343 82 H391
+        M-5 1 H103 C229 1 208 82 343 82 H391
+        M-5 10 H103 C229 10 208 82 343 82 H391
+        M-5 28 H103 C229 28 208 82 343 82 H391
+        M-5 37 H103 C229 37 208 82 343 82 H391
+        M-5 46 H103 C229 46 208 82 343 82 H391
+        M-5 55 H103 C229 55 208 110 343 110 H391
+        M-5 64 H103 C229 64 208 110 343 110 H391
+        M-5 73 H103 C229 73 208 110 343 110 H391
+        M-5 82 H103 C229 82 208 110 343 110 H391
+        M-5 91 H103 C229 91 208 110 343 110 H391
+        M-5 109 H103 C229 109 208 110 343 110 H391
+        M-5 118 H103 C229 118 208 110 343 110 H391
+        M-5 127 H103 C229 127 208 110 343 110 H391
+        M-5 136 H103 C229 136 208 138 343 138 H391
+        M-5 145 H103 C229 145 208 138 343 138 H391
+        M-5 154 H103 C229 154 208 138 343 138 H391
+        M-5 163 H103 C229 163 208 138 343 138 H391
+        M-5 181 H103 C229 181 208 138 343 138 H391
+        M-5 190 H103 C229 190 208 138 343 138 H391
+        M-5 199 H103 C229 199 208 138 343 138 H391
+        M-5 208 H103 C229 208 208 138 343 138 H391"/>
+      <g stroke="#ff77bc">
+        <path id="line0" d="M-5 19 H103 C229 19 208 82 343 82 H391" pathLength="100" stroke-width="2"/>
+        <use href="#line0" class="pulse" style="animation-delay:0s"/>
+      </g>
+      <g stroke="#65ffe2">
+        <path id="line1" d="M-5 100 H103 C229 100 208 110 343 110 H391" pathLength="100" stroke-width="2"/>
+        <use href="#line1" class="pulse" style="animation-delay:0.55s"/>
+      </g>
+      <g stroke="#a398ff">
+        <path id="line2" d="M-5 172 H103 C229 172 208 138 343 138 H391" pathLength="100" stroke-width="2"/>
+        <use href="#line2" class="pulse" style="animation-delay:1.1s"/>
+      </g>
+    </g>
+  </svg>
+
+  <g class="output">
+    <text x="10" y="39" font-weight="bold"><tspan fill="#65ffe2">$</tspan> rtk go test</text>
+    <circle cy="82" r="3" fill="#ff77bc"/>
+    <text x="14" y="87"><tspan fill="#ff87c5">[FAIL]</tspan> TestFail</text>
+    <g class="detail">
+      <g class="location">
+        <circle cy="110" r="3" fill="#65ffe2"/>
+        <text x="14" y="115" style="fill:#65ffe2">foo_test.go:42:</text>
+      </g>
+      <g class="message">
+        <circle cy="138" r="3" fill="#a398ff"/>
+        <text x="14" y="143" class="long">values differ after normalization</text>
+        <text x="14" y="143" class="short">values differ after<tspan x="14" dy="18">normalization</tspan></text>
+      </g>
+    </g>
+  </g>
+  <g style="transform:translateX(100%)" fill="none" stroke="#cec9ff" stroke-width="1.7">
+    <text x="-43" y="39" text-anchor="end" stroke="none" style="fill:#cec9ff">#994</text>
+    <path d="M-34 39l11-11m-11 0h11v11"/>
+  </g>
+</svg>
