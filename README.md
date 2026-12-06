@@ -1,6 +1,6 @@
 <img src="./assets/shanghai.webp" width="100%" alt="em0t in neon above the Huangpu River. A little robot codes at a window overlooking Shanghai." />
 
-I’m a backend engineer in Shanghai. Most of my commits go to private repos at work, where I also write plugins for coding agents and automate code review.
+I build software with AI agents. Lately I’ve been experimenting with what to hand off to them and when to take the keyboard back.
 
 ### On my desk
 
