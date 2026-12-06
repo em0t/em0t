@@ -2,8 +2,6 @@
 
 I’m a backend engineer in Shanghai. Most of my commits go to private repos at work, where I also write plugins for coding agents and automate code review.
 
-I’m exploring **[GPUI](https://gpui.rs/)** and [GPUI Kit](https://github.com/longbridge/gpui-kit) to build fast, cross-platform desktop apps in Rust.
-
 ### On my desk
 
 I organize my notes and tasks in Obsidian and follow [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills). My fingers still expect `hjkl` to work everywhere.
