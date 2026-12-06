@@ -25,4 +25,4 @@ I organize my notes and tasks in Obsidian and follow [Obsidian Skills](https://g
 
 </details>
 
-<sub>From the archives · [My RTK patches](https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged+author%3Aem0t)</sub>
+<sub>From the archives · [My RTK patches](https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged+author%3Aem0t) · [PR labels](https://gist.github.com/em0t/499a558145b54e671442c434acca8436)</sub>
