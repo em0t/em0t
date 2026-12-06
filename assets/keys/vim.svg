@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="112" viewBox="0 0 116 112">
+  <title>Vim</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .cap { animation: press 6s 0s ease-in-out infinite; }
+      .lamp { animation: light 6s 0s ease-out infinite; }
+      @keyframes press {
+        0%, 10%, 100% { transform: translateY(0); }
+        4%, 6% { transform: translateY(7px); }
+      }
+      @keyframes light {
+        0%, 18%, 100% { opacity: 0; }
+        4%, 7% { opacity: 1; }
+      }
+    }
+  </style>
+  <defs>
+    <linearGradient id="top" x2=".25" y2="1">
+      <stop stop-color="#242343"/><stop offset=".75" stop-color="#393c68"/><stop offset="1" stop-color="#454775"/>
+    </linearGradient>
+    <radialGradient id="led" cy=".8">
+      <stop stop-color="#60f1b3" stop-opacity=".3"/><stop offset="1" stop-color="#60f1b3" stop-opacity=".04"/>
+    </radialGradient>
+    <clipPath id="socket"><rect x="3" y="3" width="110" height="99" rx="15"/></clipPath>
+    <path id="face" d="M23 6H93Q103 6 103.5 16L106 72Q106.5 84 95 84H21Q9.5 84 10 72L12.5 16Q13 6 23 6Z"/>
+  </defs>
+  <rect x="2" y="10" width="112" height="98" rx="16" fill="#131327"/>
+  <path stroke="#60f1b3" stroke-width="2" stroke-linecap="round" d="M29 104H87"/>
+  <g clip-path="url(#socket)">
+    <g class="cap">
+      <path d="M21 4H95Q106 4 107 16L113 88Q114 101 99 101H17Q2 101 3 88L9 16Q10 4 21 4" fill="#272747" stroke="#161629" stroke-width="2"/>
+      <path fill="#555b84" d="M11 15 23 72 6 96Q3 93 5 80Z"/>
+      <path fill="#383960" d="M105 15 93 72 110 96Q113 93 111 80Z"/>
+      <use href="#face" fill="url(#top)" stroke="#868aba" stroke-width="1.5"/>
+      <path stroke="#b3b9dd" fill="none" d="M13 25 13.5 17Q14 7 24 7H74"/>
+      <path stroke="#60f1b3" opacity=".75" stroke-width="1.5" fill="none" d="M15 81Q17 84 24 84H92Q99 84 101 81"/>
+      <g class="lamp" opacity="0">
+        <use href="#face" fill="url(#led)" stroke="#60f1b3" stroke-width="2"/>
+        <path stroke="#60f1b3" stroke-width="2" d="M28 19v8m-4-4h8 M89 41v6m-3-3h6"/>
+      </g>
+      <svg x="38" y="13" width="40" height="40" viewBox="-1 -1 26 26" shape-rendering="crispEdges">
+      <path fill="#075546" d="M12 0 24 12 12 24 0 12Z"/>
+      <path fill="#36b878" d="M12 1 23 12 12 23 1 12Z"/>
+      <path fill="#6df5ae" d="M1 12 12 1 23 12 12 4Z"/>
+      <path fill="#0a856a" d="M12 21 22 12H12Z"/>
+      <path stroke="#20323d" stroke-width="2" paint-order="stroke" fill="#f8f5ec" d="M3 4H12V7H10V15L17 7H15V4H23V7H21L10 20H6V7H3Z"/>
+      </svg>
+      <text x="58" y="71" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Vim</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="112" viewBox="0 0 116 112">
+  <title>Orca</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .cap { animation: press 6s 3.125s ease-in-out infinite; }
+      .lamp { animation: light 6s 3.125s ease-out infinite; }
+      @keyframes press {
+        0%, 10%, 100% { transform: translateY(0); }
+        4%, 6% { transform: translateY(7px); }
+      }
+      @keyframes light {
+        0%, 18%, 100% { opacity: 0; }
+        4%, 7% { opacity: 1; }
+      }
+    }
+  </style>
+  <defs>
+    <linearGradient id="top" x2=".25" y2="1">
+      <stop stop-color="#242343"/><stop offset=".75" stop-color="#393c68"/><stop offset="1" stop-color="#454775"/>
+    </linearGradient>
+    <radialGradient id="led" cy=".8">
+      <stop stop-color="#67eff3" stop-opacity=".3"/><stop offset="1" stop-color="#67eff3" stop-opacity=".04"/>
+    </radialGradient>
+    <clipPath id="socket"><rect x="3" y="3" width="110" height="99" rx="15"/></clipPath>
+    <path id="face" d="M23 6H93Q103 6 103.5 16L106 72Q106.5 84 95 84H21Q9.5 84 10 72L12.5 16Q13 6 23 6Z"/>
+  </defs>
+  <rect x="2" y="10" width="112" height="98" rx="16" fill="#131327"/>
+  <path stroke="#67eff3" stroke-width="2" stroke-linecap="round" d="M29 104H87"/>
+  <g clip-path="url(#socket)">
+    <g class="cap">
+      <path d="M21 4H95Q106 4 107 16L113 88Q114 101 99 101H17Q2 101 3 88L9 16Q10 4 21 4" fill="#272747" stroke="#161629" stroke-width="2"/>
+      <path fill="#555b84" d="M11 15 23 72 6 96Q3 93 5 80Z"/>
+      <path fill="#383960" d="M105 15 93 72 110 96Q113 93 111 80Z"/>
+      <use href="#face" fill="url(#top)" stroke="#868aba" stroke-width="1.5"/>
+      <path stroke="#b3b9dd" fill="none" d="M13 25 13.5 17Q14 7 24 7H74"/>
+      <path stroke="#67eff3" opacity=".75" stroke-width="1.5" fill="none" d="M15 81Q17 84 24 84H92Q99 84 101 81"/>
+      <g class="lamp" opacity="0">
+        <use href="#face" fill="url(#led)" stroke="#67eff3" stroke-width="2"/>
+        <path stroke="#67eff3" stroke-width="2" d="M28 19v8m-4-4h8 M89 41v6m-3-3h6"/>
+      </g>
+      <svg x="38" y="13" width="40" height="40" viewBox="-1 -1 26 26" shape-rendering="crispEdges">
+      <path stroke="#83d1e6" stroke-width=".8" fill="#11142e" d="M0 13 3 10 9 8 13 3 14 9 19 12 21 11 19 7 22 8 24 6V10L23 11 21 15 14 18 11 18 12 21 7 18 3 17 0 15Z"/>
+      <path fill="#ecffff" d="M1 15H7L8 17H4ZM10 15H16L20 14 15 17H11ZM5 12H6V11H9V13H5Z"/>
+      <path fill="#70a5ce" d="M3 10 10 8V9L3 11ZM14 9 17 11H14Z"/>
+      <path fill="#5cf5f0" d="M3 13H4V14H3ZM2 5H3V6H2ZM19 20H21V21H19Z"/>
+      </svg>
+      <text x="58" y="71" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Orca</text>
+    </g>
+  </g>
+</svg>

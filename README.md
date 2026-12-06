@@ -1,11 +1,26 @@
 <img src="./assets/shanghai.webp" width="100%" alt="em0t in neon above the Huangpu River. A little robot codes at a window overlooking Shanghai." />
 
-I build backend services and tools for **Claude Code** and **Codex**. When a test fails, I want the agent to see the same clues I’d look for in Vim.
+I’m a backend engineer in Shanghai. Most of my commits go to private repos at work, where I also write plugins for coding agents and automate code review.
 
-### Three lines worth keeping
+### On my desk
 
-[RTK](https://github.com/rtk-ai/rtk) shortens command output to save tokens. It used to keep the name of a failing Go test but could lose *where* and *why* it failed. [My patch](https://github.com/rtk-ai/rtk/pull/994) keeps the file, line number and assertion together.
+Lately I’ve been trying Gemini, Antigravity and Orca. My fingers still expect `hjkl` to work everywhere.
 
-<a href="https://github.com/rtk-ai/rtk/pull/994"><img src="./assets/go-test.svg" width="100%" height="176" alt="Example from RTK pull request 994. TestFail failed at foo_test.go:42 because values differ after normalization. Open the patch." /></a>
+<p align="center">
+<a href="https://www.vim.org/"><img src="./assets/keys/vim.svg" width="116" height="112" alt="Vim" /></a>
+<a href="https://claude.com/product/claude-code"><img src="./assets/keys/claude-code.svg" width="116" height="112" alt="Claude Code" /></a>
+<a href="https://openai.com/codex/"><img src="./assets/keys/codex.svg" width="116" height="112" alt="Codex" /></a>
+<a href="https://gemini.google.com/"><img src="./assets/keys/gemini.svg" width="116" height="112" alt="Gemini" /></a>
+<a href="https://antigravity.google/"><img src="./assets/keys/antigravity.svg" width="116" height="112" alt="Antigravity" /></a>
+<a href="https://github.com/stablyai/orca"><img src="./assets/keys/orca.svg" width="116" height="112" alt="Orca" /></a>
+</p>
 
-**More patches** &nbsp; [Git diff headers](https://github.com/rtk-ai/rtk/pull/993) · [Go build errors](https://github.com/rtk-ai/rtk/pull/992) · [Untracked files](https://github.com/rtk-ai/rtk/pull/991)
+<details>
+<summary><b>What happens if I leave Antigravity on overnight?</b></summary>
+
+<br />
+<img src="./assets/after-hours.webp" width="100%" alt="The robot is still typing, now riding an orca through the sky over Shanghai. A sesame milkshake floats beside the laptop." />
+
+</details>
+
+<sub>From the archives · [My RTK patches](https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+is%3Amerged+author%3Aem0t)</sub>

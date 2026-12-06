@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="112" viewBox="0 0 116 112">
+  <title>Claude Code</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .cap { animation: press 6s 0.625s ease-in-out infinite; }
+      .lamp { animation: light 6s 0.625s ease-out infinite; }
+      @keyframes press {
+        0%, 10%, 100% { transform: translateY(0); }
+        4%, 6% { transform: translateY(7px); }
+      }
+      @keyframes light {
+        0%, 18%, 100% { opacity: 0; }
+        4%, 7% { opacity: 1; }
+      }
+    }
+  </style>
+  <defs>
+    <linearGradient id="top" x2=".25" y2="1">
+      <stop stop-color="#242343"/><stop offset=".75" stop-color="#393c68"/><stop offset="1" stop-color="#454775"/>
+    </linearGradient>
+    <radialGradient id="led" cy=".8">
+      <stop stop-color="#ffaa80" stop-opacity=".3"/><stop offset="1" stop-color="#ffaa80" stop-opacity=".04"/>
+    </radialGradient>
+    <clipPath id="socket"><rect x="3" y="3" width="110" height="99" rx="15"/></clipPath>
+    <path id="face" d="M23 6H93Q103 6 103.5 16L106 72Q106.5 84 95 84H21Q9.5 84 10 72L12.5 16Q13 6 23 6Z"/>
+  </defs>
+  <rect x="2" y="10" width="112" height="98" rx="16" fill="#131327"/>
+  <path stroke="#ffaa80" stroke-width="2" stroke-linecap="round" d="M29 104H87"/>
+  <g clip-path="url(#socket)">
+    <g class="cap">
+      <path d="M21 4H95Q106 4 107 16L113 88Q114 101 99 101H17Q2 101 3 88L9 16Q10 4 21 4" fill="#272747" stroke="#161629" stroke-width="2"/>
+      <path fill="#555b84" d="M11 15 23 72 6 96Q3 93 5 80Z"/>
+      <path fill="#383960" d="M105 15 93 72 110 96Q113 93 111 80Z"/>
+      <use href="#face" fill="url(#top)" stroke="#868aba" stroke-width="1.5"/>
+      <path stroke="#b3b9dd" fill="none" d="M13 25 13.5 17Q14 7 24 7H74"/>
+      <path stroke="#ffaa80" opacity=".75" stroke-width="1.5" fill="none" d="M15 81Q17 84 24 84H92Q99 84 101 81"/>
+      <g class="lamp" opacity="0">
+        <use href="#face" fill="url(#led)" stroke="#ffaa80" stroke-width="2"/>
+        <path stroke="#ffaa80" stroke-width="2" d="M28 19v8m-4-4h8 M89 41v6m-3-3h6"/>
+      </g>
+      <svg x="38" y="13" width="40" height="40" viewBox="-1 -1 26 26" shape-rendering="crispEdges">
+      <path fill="#f78c64" d="M3 5H21V11H24V14H21V17H20V20H18V17H16V20H14V17H10V20H8V17H6V20H4V17H3V14H0V11H3Z"/>
+      <path fill="#ffc69b" d="M3 5H21V7H5V11H3ZM0 11H3V12H0ZM21 11H24V12H21Z"/>
+      <path fill="#cf604b" d="M3 15H21V17H3Z"/>
+      <path fill="#231725" d="M7 9H9V13H7ZM15 9H17V13H15Z"/>
+      </svg>
+      <text x="58" y="71" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Claude Code</text>
+    </g>
+  </g>
+</svg>
