@@ -2,24 +2,26 @@
 
 I’m a backend engineer in Shanghai. Most of my commits go to private repos at work, where I also write plugins for coding agents and automate code review.
 
+I’m exploring **[GPUI](https://gpui.rs/)** and [GPUI Kit](https://github.com/longbridge/gpui-kit) to build fast, cross-platform desktop apps in Rust.
+
 ### On my desk
 
-Lately I’ve been trying Gemini, Antigravity and Orca. My fingers still expect `hjkl` to work everywhere.
+I organize my notes and tasks in Obsidian and follow [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills). My fingers still expect `hjkl` to work everywhere.
 
 <p align="center">
 <a href="https://www.vim.org/"><img src="./assets/keys/vim.svg" width="116" height="112" alt="Vim" /></a>
 <a href="https://claude.com/product/claude-code"><img src="./assets/keys/claude-code.svg" width="116" height="112" alt="Claude Code" /></a>
 <a href="https://openai.com/codex/"><img src="./assets/keys/codex.svg" width="116" height="112" alt="Codex" /></a>
-<a href="https://gemini.google.com/"><img src="./assets/keys/gemini.svg" width="116" height="112" alt="Gemini" /></a>
 <a href="https://antigravity.google/"><img src="./assets/keys/antigravity.svg" width="116" height="112" alt="Antigravity" /></a>
 <a href="https://github.com/stablyai/orca"><img src="./assets/keys/orca.svg" width="116" height="112" alt="Orca" /></a>
+<a href="https://obsidian.md/"><img src="./assets/keys/obsidian.svg" width="116" height="112" alt="Obsidian" /></a>
 </p>
 
 <details>
 <summary><b>What happens if I leave Antigravity on overnight?</b></summary>
 
 <br />
-<img src="./assets/after-hours.webp" width="100%" alt="The robot is still typing, now riding an orca through the sky over Shanghai. A sesame milkshake floats beside the laptop." />
+<img src="./assets/night-flight.webp" width="100%" alt="The robot is still typing, now riding an orca through the sky over Shanghai. A violet crystal floats beside the laptop." />
 
 </details>
 
