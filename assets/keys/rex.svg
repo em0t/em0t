@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="112" viewBox="0 0 116 112">
+  <title>Rex</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .cap { animation: press 6s 2.5s ease-in-out infinite; }
+      .lamp { animation: light 6s 2.5s ease-out infinite; }
+      @keyframes press {
+        0%, 10%, 100% { transform: translateY(0); }
+        4%, 6% { transform: translateY(7px); }
+      }
+      @keyframes light {
+        0%, 18%, 100% { opacity: 0; }
+        4%, 7% { opacity: 1; }
+      }
+    }
+  </style>
+  <defs>
+    <linearGradient id="top" x2=".25" y2="1">
+      <stop stop-color="#242343"/><stop offset=".75" stop-color="#393c68"/><stop offset="1" stop-color="#454775"/>
+    </linearGradient>
+    <radialGradient id="led" cy=".8">
+      <stop stop-color="#ff92ba" stop-opacity=".3"/><stop offset="1" stop-color="#ff92ba" stop-opacity=".04"/>
+    </radialGradient>
+    <clipPath id="socket"><rect x="3" y="3" width="110" height="99" rx="15"/></clipPath>
+    <path id="face" d="M23 6H93Q103 6 103.5 16L106 72Q106.5 84 95 84H21Q9.5 84 10 72L12.5 16Q13 6 23 6Z"/>
+  </defs>
+  <rect x="2" y="10" width="112" height="98" rx="16" fill="#131327"/>
+  <path stroke="#ff92ba" stroke-width="2" stroke-linecap="round" d="M29 104H87"/>
+  <g clip-path="url(#socket)">
+    <g class="cap">
+      <path d="M21 4H95Q106 4 107 16L113 88Q114 101 99 101H17Q2 101 3 88L9 16Q10 4 21 4" fill="#272747" stroke="#161629" stroke-width="2"/>
+      <path fill="#555b84" d="M11 15 23 72 6 96Q3 93 5 80Z"/>
+      <path fill="#383960" d="M105 15 93 72 110 96Q113 93 111 80Z"/>
+      <use href="#face" fill="url(#top)" stroke="#868aba" stroke-width="1.5"/>
+      <path stroke="#b3b9dd" fill="none" d="M13 25 13.5 17Q14 7 24 7H74"/>
+      <path stroke="#ff92ba" opacity=".75" stroke-width="1.5" fill="none" d="M15 81Q17 84 24 84H92Q99 84 101 81"/>
+      <g class="lamp" opacity="0">
+        <use href="#face" fill="url(#led)" stroke="#ff92ba" stroke-width="2"/>
+        <path stroke="#ff92ba" stroke-width="2" d="M28 19v8m-4-4h8 M89 41v6m-3-3h6"/>
+      </g>
+      <svg x="38" y="13" width="40" height="40" viewBox="-1 -1 26 26" shape-rendering="crispEdges">
+        <defs>
+          <linearGradient id="sunset" x1="0" y1="1" x2="1" y2="0">
+            <stop stop-color="#63e8ff"/><stop offset=".35" stop-color="#d178ff"/>
+            <stop offset=".58" stop-color="#ff609b"/><stop offset=".82" stop-color="#ff972d"/>
+            <stop offset="1" stop-color="#ffe537"/>
+          </linearGradient>
+          <linearGradient id="dino" x1="0" y1="1" x2=".65" y2="0">
+            <stop stop-color="#c4a7ff"/><stop offset=".55" stop-color="#ffddf1"/><stop offset="1" stop-color="#fffef1"/>
+          </linearGradient>
+        </defs>
+        <rect width="24" height="24" rx="6" fill="url(#sunset)"/>
+        <path fill="url(#dino)" d="M9 2H10L12 3H16L20 5 22 8V11L20 14 16 16 11 17 16 18 14 21 11 22H9L6 19H4V16L2 14 4 12 2 9 5 8 5 4 8 5Z"/>
+        <path fill="#392363" d="M9 11H10L11 12V14L10 15 8 14V12ZM11 17L16 16V18Z"/>
+      </svg>
+      <text x="58" y="71" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Rex</text>
+    </g>
+  </g>
+</svg>

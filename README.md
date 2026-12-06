@@ -4,16 +4,16 @@ I build software with AI agents. Lately I’ve been experimenting with what to h
 
 ### On my desk
 
-I organize my notes and tasks in Obsidian and follow [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills). My fingers still expect `hjkl` to work everywhere.
-
 <p align="center">
-<a href="https://www.vim.org/"><img src="./assets/keys/vim.svg" width="116" height="112" alt="Vim" /></a>
-<a href="https://claude.com/product/claude-code"><img src="./assets/keys/claude-code.svg" width="116" height="112" alt="Claude Code" /></a>
+<a href="https://claude.com/product/claude-code"><img src="./assets/keys/claude.svg" width="116" height="112" alt="Claude" /></a>
 <a href="https://openai.com/codex/"><img src="./assets/keys/codex.svg" width="116" height="112" alt="Codex" /></a>
 <a href="https://antigravity.google/"><img src="./assets/keys/antigravity.svg" width="116" height="112" alt="Antigravity" /></a>
-<a href="https://github.com/stablyai/orca"><img src="./assets/keys/orca.svg" width="116" height="112" alt="Orca" /></a>
+<a href="https://www.superlogical.com/rex"><img src="./assets/keys/rex.svg" width="116" height="112" alt="Rex" /></a>
+<a href="https://www.vim.org/"><img src="./assets/keys/vim.svg" width="116" height="112" alt="Vim" /></a>
 <a href="https://obsidian.md/"><img src="./assets/keys/obsidian.svg" width="116" height="112" alt="Obsidian" /></a>
 </p>
+
+Rex is my terminal. Vim is why I keep reaching for `hjkl` in every app. I organize my notes and tasks in Obsidian and follow [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills).
 
 <details>
 <summary><b>What happens if I leave Antigravity on overnight?</b></summary>

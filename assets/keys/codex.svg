@@ -2,8 +2,8 @@
   <title>Codex</title>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .cap { animation: press 6s 1.25s ease-in-out infinite; }
-      .lamp { animation: light 6s 1.25s ease-out infinite; }
+      .cap { animation: press 6s 0.625s ease-in-out infinite; }
+      .lamp { animation: light 6s 0.625s ease-out infinite; }
       @keyframes press {
         0%, 10%, 100% { transform: translateY(0); }
         4%, 6% { transform: translateY(7px); }
