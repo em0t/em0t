@@ -1,6 +1,6 @@
 <img src="./assets/shanghai.webp" width="100%" alt="em0t in neon above the Huangpu River. A little robot codes at a window overlooking Shanghai." />
 
-I build software with AI agents. Recently I’ve been training small [Qwen models on Hugging Face](https://huggingface.co/Qwen) on an A100 in Google Colab.
+I build software with AI agents. Recently I’ve been using an A100 in Google Colab to train small models from the [Qwen family on Hugging Face](https://huggingface.co/Qwen).
 
 ### On my desk
 
