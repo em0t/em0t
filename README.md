@@ -1,13 +1,13 @@
 <img src="./assets/shanghai.webp" width="100%" alt="em0t in neon above the Huangpu River. A little robot codes at a window overlooking Shanghai." />
 
-I build software with AI agents. Lately I’ve been experimenting with what to hand off to them and when to take the keyboard back.
+I build software with AI agents. Recently I’ve been training small [Qwen models on Hugging Face](https://huggingface.co/Qwen) on an A100 in Google Colab.
 
 ### On my desk
 
 <p align="center">
 <a href="https://claude.com/product/claude-code"><img src="./assets/keys/claude.svg" width="116" height="112" alt="Claude" /></a>
-<a href="https://openai.com/codex/"><img src="./assets/keys/codex.svg" width="116" height="112" alt="Codex" /></a>
 <a href="https://antigravity.google/"><img src="./assets/keys/antigravity.svg" width="116" height="112" alt="Antigravity" /></a>
+<a href="https://colab.research.google.com/"><img src="./assets/keys/colab.svg" width="116" height="112" alt="Colab" /></a>
 <a href="https://www.superlogical.com/rex"><img src="./assets/keys/rex.svg" width="116" height="112" alt="Rex" /></a>
 <a href="https://www.vim.org/"><img src="./assets/keys/vim.svg" width="116" height="112" alt="Vim" /></a>
 <a href="https://obsidian.md/"><img src="./assets/keys/obsidian.svg" width="116" height="112" alt="Obsidian" /></a>

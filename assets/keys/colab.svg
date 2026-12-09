@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="116" height="112" viewBox="0 0 116 112">
-  <title>Codex</title>
+  <title>Colab</title>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .cap { animation: press 6s 0.625s ease-in-out infinite; }
-      .lamp { animation: light 6s 0.625s ease-out infinite; }
+      .cap { animation: press 6s 1.25s ease-in-out infinite; }
+      .lamp { animation: light 6s 1.25s ease-out infinite; }
       @keyframes press {
         0%, 10%, 100% { transform: translateY(0); }
         4%, 6% { transform: translateY(7px); }
@@ -19,13 +19,13 @@
       <stop stop-color="#242343"/><stop offset=".75" stop-color="#393c68"/><stop offset="1" stop-color="#454775"/>
     </linearGradient>
     <radialGradient id="led" cy=".8">
-      <stop stop-color="#adb5ff" stop-opacity=".3"/><stop offset="1" stop-color="#adb5ff" stop-opacity=".04"/>
+      <stop stop-color="#ffb834" stop-opacity=".3"/><stop offset="1" stop-color="#ffb834" stop-opacity=".04"/>
     </radialGradient>
     <clipPath id="socket"><rect x="3" y="3" width="110" height="99" rx="15"/></clipPath>
     <path id="face" d="M23 6H93Q103 6 103.5 16L106 72Q106.5 84 95 84H21Q9.5 84 10 72L12.5 16Q13 6 23 6Z"/>
   </defs>
   <rect x="2" y="10" width="112" height="98" rx="16" fill="#131327"/>
-  <path stroke="#adb5ff" stroke-width="2" stroke-linecap="round" d="M29 104H87"/>
+  <path stroke="#ffb834" stroke-width="2" stroke-linecap="round" d="M29 104H87"/>
   <g clip-path="url(#socket)">
     <g class="cap">
       <path d="M21 4H95Q106 4 107 16L113 88Q114 101 99 101H17Q2 101 3 88L9 16Q10 4 21 4" fill="#272747" stroke="#161629" stroke-width="2"/>
@@ -33,20 +33,17 @@
       <path fill="#383960" d="M105 15 93 72 110 96Q113 93 111 80Z"/>
       <use href="#face" fill="url(#top)" stroke="#868aba" stroke-width="1.5"/>
       <path stroke="#b3b9dd" fill="none" d="M13 25 13.5 17Q14 7 24 7H74"/>
-      <path stroke="#adb5ff" opacity=".75" stroke-width="1.5" fill="none" d="M15 81Q17 84 24 84H92Q99 84 101 81"/>
+      <path stroke="#ffb834" opacity=".75" stroke-width="1.5" fill="none" d="M15 81Q17 84 24 84H92Q99 84 101 81"/>
       <g class="lamp" opacity="0">
-        <use href="#face" fill="url(#led)" stroke="#adb5ff" stroke-width="2"/>
-        <path stroke="#adb5ff" stroke-width="2" d="M28 19v8m-4-4h8 M89 41v6m-3-3h6"/>
+        <use href="#face" fill="url(#led)" stroke="#ffb834" stroke-width="2"/>
+        <path stroke="#ffb834" stroke-width="2" d="M28 19v8m-4-4h8 M89 41v6m-3-3h6"/>
       </g>
       <svg x="38" y="13" width="40" height="40" viewBox="-1 -1 26 26" shape-rendering="crispEdges">
-      <defs><linearGradient id="cloud" x2="0" y2="1">
-        <stop stop-color="#f2edff"/><stop offset=".44" stop-color="#abbaff"/><stop offset=".45" stop-color="#8599ff"/><stop offset="1" stop-color="#5347e8"/>
-      </linearGradient></defs>
-      <path fill="url(#cloud)" d="M5 3H8V1H15V3H19V5H22V8H24V15H22V19H19V21H16V23H9V21H5V19H2V16H0V9H2V5H5Z"/>
-      <path fill="#283294" d="M6 7H8L13 12V13L8 18H6V16L10 12 6 9ZM13 16H19V18H13Z"/>
-      <path fill="#fff" d="M5 6H7L12 11V12L7 17H5V15L9 11 5 8ZM13 15H19V17H13Z"/>
+      <path fill="#f9ab00" d="M2 8H4V6H6V4H12V6H14V9H11V8H6V9H5V15H6V16H11V15H14V18H12V20H6V18H4V16H2Z"/>
+      <path fill="#ffca28" d="M16 6H22V8H24V16H22V18H16V16H14V8H16ZM17 9V15H21V9Z"/>
+      <path fill="#fff0b3" d="M5 7H7V8H5ZM17 7H21V8H17Z"/>
       </svg>
-      <text x="58" y="71" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Codex</text>
+      <text x="58" y="71" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Colab</text>
     </g>
   </g>
 </svg>
